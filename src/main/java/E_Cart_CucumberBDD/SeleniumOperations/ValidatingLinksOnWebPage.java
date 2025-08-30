@@ -20,7 +20,7 @@ public class ValidatingLinksOnWebPage {
 		
 		WebDriver driver = new ChromeDriver();
 		Properties p = new Properties();
-		FileReader file = new FileReader(System.getProperty("User.dir")+"\\Links.properties");
+		FileReader file = new FileReader(System.getProperty("user.dir")+"\\Links.properties");
 		p.load(file);
 		
 		driver.get(p.getProperty("ApplicationURL"));

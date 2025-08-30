@@ -33,7 +33,7 @@ public class CaturingScreenShot {
 	      }*/
 		
 		//TakesScreenshot snap = (TakesScreenshot) driver;
-		String timestamp = new SimpleDateFormat("yyyy-mm-dd-HH-mm-ss").format(new Date());
+		String timestamp = new SimpleDateFormat("yyyy-MM-dd-HH-mm-ss").format(new Date());
 		String name = "Snap_"+timestamp+".jpeg";
 		File shot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
 		FileUtils.copyFile(shot, new File(".\\SnapShots\\"+name));
